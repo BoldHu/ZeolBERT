@@ -57,7 +57,7 @@ Available Data:
 
 Download and place the models in `./pretrained_model/bert-base-cased`:
 
-* [Pre-trained Model and Fine-tuned Models](https://www.kaggle.com/datasets/boldhu/original-dataset-for-zeolbert)
+* [Pre-trained Model and Fine-tuned Models](https://www.kaggle.com/datasets/boldhu/zeolbert-pretrained-weigyht)
 
 ## Usage
 
