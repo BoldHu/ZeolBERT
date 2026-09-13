@@ -1,0 +1,725 @@
+[
+    {
+        "text": "For preparing the seed slurry, 1.92 g KOH was dissolved in 10 g distilled water in a plastic bottle under stirring condition, then 0.20 g Al foil was added to the bottle that was capped loosely to let H2 gas evolved out.",
+        "results": [
+            {
+                "relation": "React",
+                "entities": [
+                    {
+                        "entity": "preparing",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "seed slurry",
+                        "entity_type": "product"
+                    }
+                ]
+            },
+            {
+                "relation": "Add",
+                "entities": [
+                    {
+                        "entity": "dissolved",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "1.92 g KOH",
+                        "entity_type": "material"
+                    },
+                    {
+                        "entity": "10 g distilled water",
+                        "entity_type": "material"
+                    },
+                    {
+                        "entity": "plastic bottle",
+                        "entity_type": "container"
+                    }
+                ]
+            },
+            {
+                "relation": "Add",
+                "entities": [
+                    {
+                        "entity": "added",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "0.20 g Al foil",
+                        "entity_type": "material"
+                    },
+                    {
+                        "entity": "bottle",
+                        "entity_type": "container"
+                    }
+                ]
+            },
+            {
+                "relation": "Stir",
+                "entities": [
+                    {
+                        "entity": "stirring",
+                        "entity_type": "action"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "After the Al foil was completely dissolved in the solution, another solution composed of 5.7 g tetraethylammonium hydroxide, 15.7 g ludox, and 8 g distilled water was added dropwise under drastic stir.",
+        "results": [
+            {
+                "relation": "Add",
+                "entities": [
+                    {
+                        "entity": "dissolved",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "Al foil",
+                        "entity_type": "material"
+                    }
+                ]
+            },
+            {
+                "relation": "Add",
+                "entities": [
+                    {
+                        "entity": "added",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "15.7 g ludox",
+                        "entity_type": "material"
+                    },
+                    {
+                        "entity": "8 g distilled water",
+                        "entity_type": "material"
+                    },
+                    {
+                        "entity": "5.7 g tetraethylammonium hydroxide",
+                        "entity_type": "material"
+                    }
+                ]
+            },
+            {
+                "relation": "Stir",
+                "entities": [
+                    {
+                        "entity": "stir",
+                        "entity_type": "action"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "After that, the stir was continued for extra 60 min.",
+        "results": [
+            {
+                "relation": "Stir",
+                "entities": [
+                    {
+                        "entity": "stir",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "60 min",
+                        "entity_type": "duration"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "The gel thus obtained was then transferred to a poly-(tetrafluoroethylene)-lined stainless steel autoclave with a capacity of 100 ml, which was subsequently heated at 150 °C for a certain period of time under rotation(20 rpm).",
+        "results": [
+            {
+                "relation": "Transfer",
+                "entities": [
+                    {
+                        "entity": "transferred",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "gel",
+                        "entity_type": "sample"
+                    },
+                    {
+                        "entity": "stainless steel autoclave",
+                        "entity_type": "container"
+                    }
+                ]
+            },
+            {
+                "relation": "Heat",
+                "entities": [
+                    {
+                        "entity": "heated",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "150 °C",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "certain period of time",
+                        "entity_type": "duration"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "The mixture of NH4-SAPO-18 and 0.01 M copper acetic solution (solid to liquid ratio: 1/100) was stirred vigorously at 80 °C for 1 h.",
+        "results": [
+            {
+                "relation": "Stir",
+                "entities": [
+                    {
+                        "entity": "stirred",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "mixture of NH4-SAPO-18 and 0.01 M copper acetic solution",
+                        "entity_type": "sample"
+                    },
+                    {
+                        "entity": "80 °C",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "1 h",
+                        "entity_type": "duration"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "The slurry was filtered and washed with deionized water in order to avoid the formation of copper oxide species.",
+        "results": [
+            {
+                "relation": "Wash",
+                "entities": [
+                    {
+                        "entity": "washed",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "deionized water",
+                        "entity_type": "solvent"
+                    },
+                    {
+                        "entity": "slurry",
+                        "entity_type": "sample"
+                    }
+                ]
+            },
+            {
+                "relation": "Particle Recovery",
+                "entities": [
+                    {
+                        "entity": "filtered",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "slurry",
+                        "entity_type": "material"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "Then the solid was dried and calcined at 550 °C for 4 h.",
+        "results": [
+            {
+                "relation": "Dry",
+                "entities": [
+                    {
+                        "entity": "dried",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "550 °C",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "4 h",
+                        "entity_type": "duration"
+                    }
+                ]
+            },
+            {
+                "relation": "Calcine",
+                "entities": [
+                    {
+                        "entity": "calcined",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "550 °C",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "4 h",
+                        "entity_type": "duration"
+                    },
+                    {
+                        "entity": "solid",
+                        "entity_type": "sample"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "CeO2 deposition on CuZ support was conducted as follows: The mixture of 1 g CuZ and 0.01 M cerium nitrate solution (solid to liquid ratio: 1/100) was stirred vigorously at room temperature before an ultrasonic treatment process for 20 min.",
+        "results": [
+            {
+                "relation": "Stir",
+                "entities": [
+                    {
+                        "entity": "stirred",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "room temperature",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "mixture of 1 g CuZ and 0.01 M cerium nitrate solution",
+                        "entity_type": "sample"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "Subsequently, 0.05 g hexamethylenetetramine was added to the solution and then stirred at 70 °C.",
+        "results": [
+            {
+                "relation": "Add",
+                "entities": [
+                    {
+                        "entity": "added",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "0.05 g hexamethylenetetramine",
+                        "entity_type": "material"
+                    }
+                ]
+            },
+            {
+                "relation": "Stir",
+                "entities": [
+                    {
+                        "entity": "stirred",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "70 °C",
+                        "entity_type": "temperature"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "CeO2 contents were controlled by the adjustment of deposition time.",
+        "results": [
+            {
+                "relation": "Process",
+                "entities": [
+                    {
+                        "entity": "adjustment",
+                        "entity_type": "action"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "Then the slurry was filtered, washed, dried, and then calcined at 550 °C for 4 h.",
+        "results": [
+            {
+                "relation": "Wash",
+                "entities": [
+                    {
+                        "entity": "washed",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "slurry",
+                        "entity_type": "sample"
+                    }
+                ]
+            },
+            {
+                "relation": "Dry",
+                "entities": [
+                    {
+                        "entity": "dried",
+                        "entity_type": "action"
+                    }
+                ]
+            },
+            {
+                "relation": "Calcine",
+                "entities": [
+                    {
+                        "entity": "calcined",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "550 °C",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "4 h",
+                        "entity_type": "duration"
+                    }
+                ]
+            },
+            {
+                "relation": "Particle Recovery",
+                "entities": [
+                    {
+                        "entity": "filtered",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "slurry",
+                        "entity_type": "sample"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "As a typical run, 0.6 g fumed silica was mixed with 1.2 g TPAOH (25 wt%), ground with the TPAOH for 10-15 min, until clear and transparent liquid was obtained.",
+        "results": [
+            {
+                "relation": "Process",
+                "entities": [
+                    {
+                        "entity": "ground",
+                        "entity_type": "action"
+                    }
+                ]
+            },
+            {
+                "relation": "Add",
+                "entities": [
+                    {
+                        "entity": "mixed",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "0.6 g fumed silica",
+                        "entity_type": "material"
+                    },
+                    {
+                        "entity": "1.2 g TPAOH (25 wt%)",
+                        "entity_type": "material"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "Then, the liquid was transformed to an autoclave, heating at 180 °C or 90 °C.",
+        "results": [
+            {
+                "relation": "Transfer",
+                "entities": [
+                    {
+                        "entity": "transformed",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "liquid",
+                        "entity_type": "sample"
+                    },
+                    {
+                        "entity": "autoclave",
+                        "entity_type": "container"
+                    }
+                ]
+            },
+            {
+                "relation": "Heat",
+                "entities": [
+                    {
+                        "entity": "heating",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "180 °C",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "90 °C",
+                        "entity_type": "temperature"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "When seed was used for the crystallization at 90 °C, it was ground with TPAOH (25 wt%) prior to grinding with fumed silica.",
+        "results": [
+            {
+                "relation": "Process",
+                "entities": [
+                    {
+                        "entity": "ground",
+                        "entity_type": "action"
+                    }
+                ]
+            },
+            {
+                "relation": "Process",
+                "entities": [
+                    {
+                        "entity": "grinding",
+                        "entity_type": "action"
+                    }
+                ]
+            },
+            {
+                "relation": "Crystallize",
+                "entities": [
+                    {
+                        "entity": "crystallization",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "90 °C",
+                        "entity_type": "temperature"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "For large scale zeolite synthesis (using 3.0 g fumed silica as silicon source), the crystallizations were performed in a reflux glass flask with or without stir, in which the TPAOH/SiO2 ratio was twice of that in little scale zeolite synthesis.",
+        "results": [
+            {
+                "relation": "Stir",
+                "entities": [
+                    {
+                        "entity": "stir",
+                        "entity_type": "action"
+                    }
+                ]
+            },
+            {
+                "relation": "Crystallize",
+                "entities": [
+                    {
+                        "entity": "crystallizations",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "reflux glass flask",
+                        "entity_type": "container"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "To recycle the TPAOH solution collected by the centrifugation, the concentration of the TPAOH solution obtained in the first synthesis run was measured by a refractometer.",
+        "results": [
+            {
+                "relation": "Particle Recovery",
+                "entities": [
+                    {
+                        "entity": "centrifugation",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "TPAOH solution",
+                        "entity_type": "material"
+                    }
+                ]
+            },
+            {
+                "relation": "Process",
+                "entities": [
+                    {
+                        "entity": "measured",
+                        "entity_type": "action"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "As the concentration (21 wt%) was slightly lower than that (25 wt%) of the initial TPAOH solution, little amount of concentrated TPAOH solution (50 wt%) was added in dropwise until the concentration back to 25 wt%.",
+        "results": [
+            {
+                "relation": "Add",
+                "entities": [
+                    {
+                        "entity": "added",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "little amount of concentrated TPAOH solution (50 wt%)",
+                        "entity_type": "material"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "To know the zeolite yield, the zeolite obtained from synthesis was weighted after calcination at 550 °C.",
+        "results": [
+            {
+                "relation": "Calcine",
+                "entities": [
+                    {
+                        "entity": "calcination",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "550 °C",
+                        "entity_type": "temperature"
+                    }
+                ]
+            },
+            {
+                "relation": "Process",
+                "entities": [
+                    {
+                        "entity": "weighted",
+                        "entity_type": "action"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "After being stirred at room temperature for 12 h, the synthesis mixture was charged into Teflon-lined autoclaves and heated at 100 °C, with rotating (60 rpm), for 14 d.",
+        "results": [
+            {
+                "relation": "Add",
+                "entities": [
+                    {
+                        "entity": "charged",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "synthesis mixture",
+                        "entity_type": "material"
+                    },
+                    {
+                        "entity": "Teflon-lined autoclaves",
+                        "entity_type": "container"
+                    }
+                ]
+            },
+            {
+                "relation": "Stir",
+                "entities": [
+                    {
+                        "entity": "stirred",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "room temperature",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "12 h",
+                        "entity_type": "duration"
+                    }
+                ]
+            },
+            {
+                "relation": "Heat",
+                "entities": [
+                    {
+                        "entity": "heated",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "100 °C",
+                        "entity_type": "temperature"
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "text": "After reaction, the solids obtained were centrifuged,washed with distilled water then dried at 100 °C overnight, and finally calcined at 550 °C for 6 h in order to remove the occluded organic material.",
+        "results": [
+            {
+                "relation": "Wash",
+                "entities": [
+                    {
+                        "entity": "washed",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "distilled water",
+                        "entity_type": "solvent"
+                    },
+                    {
+                        "entity": "solids",
+                        "entity_type": "sample"
+                    }
+                ]
+            },
+            {
+                "relation": "Dry",
+                "entities": [
+                    {
+                        "entity": "dried",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "100 °C",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "overnight",
+                        "entity_type": "duration"
+                    }
+                ]
+            },
+            {
+                "relation": "Calcine",
+                "entities": [
+                    {
+                        "entity": "calcined",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "550 °C",
+                        "entity_type": "temperature"
+                    },
+                    {
+                        "entity": "6 h",
+                        "entity_type": "duration"
+                    }
+                ]
+            },
+            {
+                "relation": "Particle Recovery",
+                "entities": [
+                    {
+                        "entity": "centrifuged",
+                        "entity_type": "action"
+                    },
+                    {
+                        "entity": "solids",
+                        "entity_type": "material"
+                    }
+                ]
+            }
+        ]
+    }]
